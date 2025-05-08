@@ -1,0 +1,9 @@
+---
+name: modules
+version: master
+
+asciidoc:
+  attributes:
+    lab_name: "Restore my Database"
+    release-version: master
+    page-pagination: true
